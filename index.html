@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Portal de Notícias</title>
+	</head>
+	<body>
+		<header>
+			<h1>Portal de Notícias</h1>
+			<nav aria-label="Navegação principal">
+				<ul>
+					<li><a href="#noticias">Notícias</a></li>
+					<li><a href="#midia">Mídia</a></li>
+					<li><a href="#contato">Contato</a></li>
+					<li><a href="#categorias">Categorias</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main>
+			<section id="noticias">
+				<h2>Últimas Notícias</h2>
+
+				<article>
+					<h3>Inteligência Artificial Transforma a Medicina</h3>
+					<p>Novos algoritmos estão ajudando médicos a diagnosticar doenças com
+						uma precisão nunca antes vista. Hospitais de referência já utilizam
+						sistemas baseados em IA para triagem e detecção precoce.</p>
+					<p><a href="#">Leia mais sobre IA na medicina</a></p>
+				</article>
+
+				<article>
+					<h3>Final do Campeonato de Futebol Termina em Empate</h3>
+					<p>Em uma partida emocionante, os times rivais não conseguiram sair
+						do zero a zero, levando a decisão para os pênaltis. A torcida
+						lotou o estádio para acompanhar a final.</p>
+					<p><a href="#">Leia mais sobre o campeonato</a></p>
+				</article>
+			</section>
+
+			<section id="midia">
+				<h2>Conteúdo em Vídeo</h2>
+				<video controls width="640" preload="metadata" aria-label="Vídeo exemplo Big Buck Bunny">
+					<source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+					<source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg">
+					<track kind="subtitles" srclang="pt" label="Português" default>
+					<p>Seu navegador não suporta o elemento de vídeo.
+						<a href="https://www.w3schools.com/html/mov_bbb.mp4">Baixe o vídeo aqui</a>.
+					</p>
+				</video>
+			</section>
+
+			<section id="contato">
+				<h2>Fale Conosco</h2>
+				<form action="#" method="post">
+
+					<fieldset>
+						<legend>Dados Pessoais</legend>
+
+						<p>
+							<label for="nome">Nome completo *</label><br>
+							<input type="text" id="nome" name="nome" required
+								minlength="3" placeholder="Seu nome completo"
+								title="Informe seu nome completo (mínimo 3 caracteres)">
+						</p>
+
+						<p>
+							<label for="email">E-mail *</label><br>
+							<input type="email" id="email" name="email" required
+								placeholder="exemplo@email.com"
+								title="Informe um e-mail válido">
+						</p>
+
+						<p>
+							<label for="telefone">Telefone</label><br>
+							<input type="tel" id="telefone" name="telefone"
+								placeholder="(00) 00000-0000"
+								pattern="\([0-9]{2}\)\s?[0-9]{4,5}-[0-9]{4}"
+								title="Formato esperado: (00) 00000-0000">
+						</p>
+
+						<p>
+							<label for="nascimento">Data de nascimento</label><br>
+							<input type="date" id="nascimento" name="nascimento">
+						</p>
+					</fieldset>
+
+					<fieldset>
+						<legend>Sua Mensagem</legend>
+
+						<p>
+							<label for="assunto">Assunto *</label><br>
+							<select id="assunto" name="assunto" required>
+								<option value="">Selecione um assunto</option>
+								<option value="sugestao">Sugestão de pauta</option>
+								<option value="correcao">Correção de informação</option>
+								<option value="elogio">Elogio</option>
+								<option value="outro">Outro</option>
+							</select>
+						</p>
+
+						<p>
+							<label for="mensagem">Mensagem *</label><br>
+							<textarea id="mensagem" name="mensagem" rows="5" cols="40"
+								required minlength="10"
+								placeholder="Escreva sua mensagem aqui..."
+								title="Escreva sua mensagem (mínimo 10 caracteres)"></textarea>
+						</p>
+
+						<p>
+							<label for="arquivo">Anexar arquivo</label><br>
+							<input type="file" id="arquivo" name="arquivo"
+								accept=".pdf,.jpg,.png">
+						</p>
+					</fieldset>
+
+					<p>
+						<button type="submit">Enviar mensagem</button>
+						<button type="reset">Limpar formulário</button>
+					</p>
+				</form>
+			</section>
+		</main>
+
+		<aside id="categorias">
+			<h2>Categorias</h2>
+			<ul>
+				<li><a href="#">Tecnologia</a></li>
+				<li><a href="#">Ciência</a></li>
+				<li><a href="#">Saúde</a></li>
+				<li><a href="#">Esportes</a></li>
+				<li><a href="#">Cultura</a></li>
+			</ul>
+		</aside>
+
+		<footer>
+			<p>&copy; 2026 Portal de Notícias. Todos os direitos reservados.</p>
+		</footer>
+	</body>
+</html>
